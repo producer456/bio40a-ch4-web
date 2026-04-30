@@ -1,0 +1,500 @@
+[
+  {
+    "sectionID": "ch04_s01",
+    "checkpoints": [
+      {
+        "afterParagraph": 2,
+        "type": "mcq",
+        "question": "Which of the four basic tissue types is BOTH excitable and contractile?",
+        "choices": ["Epithelial", "Connective", "Muscle", "Nervous"],
+        "correctAnswer": 2,
+        "explanation": "Muscle tissue is excitable (responds to electrical/chemical signals) AND contractile (shortens to produce force). Nervous tissue is excitable but not contractile.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 4,
+        "type": "mcq",
+        "question": "The nervous system derives primarily from which germ layer?",
+        "choices": ["Endoderm", "Mesoderm", "Ectoderm", "All three layers"],
+        "correctAnswer": 2,
+        "explanation": "Ectoderm ('outer') gives rise to the nervous system AND the epidermis. Easy way to remember: the nervous system grows from the same layer as your skin — both came from the same outer surface of the early embryo.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 4,
+        "type": "mcq",
+        "question": "A worm embryo has its mesoderm cells laser-zapped away. Which of these would be MISSING from the resulting worm?",
+        "choices": ["Skin epidermis", "Heart and skeletal muscle", "Lining of the gut", "Nervous system"],
+        "correctAnswer": 1,
+        "explanation": "Mesoderm gives rise to muscle (cardiac AND skeletal), connective tissues, bone, blood, and kidneys. Skin = ectoderm; gut lining = endoderm; nervous system = ectoderm.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 6,
+        "type": "mcq",
+        "question": "Which membrane lines the cavities of freely movable joints (e.g., the knee, shoulder)?",
+        "choices": ["Mucous membrane", "Serous membrane", "Synovial membrane", "Cutaneous membrane"],
+        "correctAnswer": 2,
+        "explanation": "Synovial membranes are connective tissue membranes (NO epithelium) that line freely movable joints. Fibroblasts in the inner layer secrete hyaluronan, which traps water to form synovial fluid — the lubricant that lets bones glide smoothly.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 8,
+        "type": "mcq",
+        "question": "The pleura, pericardium, and peritoneum are all examples of:",
+        "choices": ["Mucous membranes", "Serous membranes", "Synovial membranes", "Cutaneous membranes"],
+        "correctAnswer": 1,
+        "explanation": "All three line SEALED body cavities and produce serous fluid to reduce friction. Pleura = lungs, pericardium = heart, peritoneum = abdominal cavity. They're built from mesothelium (simple squamous epithelium) over a thin connective tissue layer.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 9,
+        "type": "slide",
+        "question": "The skin (cutaneous membrane) is built from this epithelium. Which type is shown?",
+        "choices": ["Simple squamous", "Pseudostratified columnar", "Stratified squamous (keratinized)", "Transitional"],
+        "correctAnswer": 2,
+        "explanation": "Multiple cell layers + a tough flat keratin-filled apical surface = keratinized stratified squamous epithelium. The dead keratinized cells at the surface waterproof the body and resist abrasion.",
+        "slideId": "strat_squamous_keratinized"
+      }
+    ]
+  },
+  {
+    "sectionID": "ch04_s02",
+    "checkpoints": [
+      {
+        "afterParagraph": 3,
+        "type": "mcq",
+        "question": "Why does epithelial tissue regenerate quickly after injury?",
+        "choices": ["It contains many blood vessels for nutrient supply", "It has a high mitotic (cell-division) rate", "It is heavily innervated", "It contains stem cells in the basement membrane"],
+        "correctAnswer": 1,
+        "explanation": "Epithelium has a high mitotic rate, allowing rapid replacement of damaged cells. It's also avascular (no blood vessels) — nutrients diffuse in from the underlying connective tissue across the basement membrane.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 7,
+        "type": "mcq",
+        "question": "Endothelium is a special type of epithelium that lines:",
+        "choices": ["The inside of the digestive tract", "Body cavities like the pleura", "Blood vessels and the heart", "The respiratory tract"],
+        "correctAnswer": 2,
+        "explanation": "Endothelium = simple squamous epithelium lining blood vessels and the heart. Mesothelium is the related type that lines body cavities (pleura, peritoneum). Both are simple squamous, just in different locations.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 10,
+        "type": "mcq",
+        "question": "Which type of cell junction creates an IMPERMEABLE seal between adjacent epithelial cells?",
+        "choices": ["Gap junction", "Tight junction", "Desmosome", "Hemidesmosome"],
+        "correctAnswer": 1,
+        "explanation": "Tight junctions seal cells together so completely that no fluid can leak between them. Critical in places like the gut lining where you don't want stomach acid leaking into your body cavity. Desmosomes anchor cells mechanically; gap junctions allow ion/molecule passage.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 12,
+        "type": "slide",
+        "question": "Identify this epithelium (lines alveoli, capillaries, body cavities):",
+        "choices": ["Simple squamous", "Simple cuboidal", "Simple columnar", "Stratified squamous"],
+        "correctAnswer": 0,
+        "explanation": "Single layer of flat, scale-like cells with widely-spaced flattened nuclei = simple squamous. The thinnest possible epithelium — perfect for diffusion (alveoli) and filtration (kidney glomeruli). Includes endothelium (vessels) and mesothelium (serous cavities).",
+        "slideId": "simple_squamous_pavement"
+      },
+      {
+        "afterParagraph": 13,
+        "type": "slide",
+        "question": "Identify this epithelium (kidney tubules / pancreatic ducts):",
+        "choices": ["Simple squamous", "Simple cuboidal", "Simple columnar", "Stratified cuboidal"],
+        "correctAnswer": 1,
+        "explanation": "Box-shaped cells with central round nuclei in a single layer = simple cuboidal. Specialized for secretion and absorption — that's why it lines kidney tubules and gland ducts.",
+        "slideId": "simple_cuboidal_pancreas"
+      },
+      {
+        "afterParagraph": 14,
+        "type": "slide",
+        "question": "What epithelium is shown here (small intestine lining)?",
+        "choices": ["Simple squamous", "Simple cuboidal", "Simple columnar", "Pseudostratified columnar"],
+        "correctAnswer": 2,
+        "explanation": "Tall column-shaped cells with basal nuclei in a single layer = simple columnar. The scattered clear cells are goblet cells (mucus-secreting). Found in digestive tract for absorption + secretion.",
+        "slideId": "simple_columnar_jejunum"
+      },
+      {
+        "afterParagraph": 15,
+        "type": "slide",
+        "question": "Identify this respiratory tract epithelium:",
+        "choices": ["Simple columnar", "Pseudostratified columnar", "Stratified columnar", "Transitional"],
+        "correctAnswer": 1,
+        "explanation": "It LOOKS layered because nuclei are at varying depths, but it's actually a SINGLE layer of irregularly shaped cells — all touch the basement membrane. Cilia on top + goblet cells = pseudostratified ciliated columnar, the classic respiratory tract lining.",
+        "slideId": "pseudostratified_trachea"
+      },
+      {
+        "afterParagraph": 17,
+        "type": "slide",
+        "question": "What epithelium is this (esophagus lining)?",
+        "choices": ["Stratified squamous (non-keratinized)", "Stratified squamous (keratinized)", "Pseudostratified columnar", "Stratified cuboidal"],
+        "correctAnswer": 0,
+        "explanation": "Multiple cell layers with flat squamous apical cells, BUT no keratin layer = non-keratinized stratified squamous. Lines moist surfaces that need protection but stay wet (esophagus, mouth, vagina).",
+        "slideId": "strat_squamous_nonkeratinized"
+      },
+      {
+        "afterParagraph": 17,
+        "type": "slide",
+        "question": "Stratified cuboidal epithelium is rare. Which gland duct is it found in?",
+        "choices": ["Pancreatic acinus", "Sweat gland duct", "Stomach lining", "Trachea"],
+        "correctAnswer": 1,
+        "explanation": "Stratified cuboidal is uncommon — found mainly in the ducts of large sweat, salivary, and mammary glands. Two or more layers of cube-shaped cells. Image: a sweat gland duct with two distinct layers visible.",
+        "slideId": "strat_cuboidal_esophagus"
+      },
+      {
+        "afterParagraph": 18,
+        "type": "slide",
+        "question": "Identify this epithelium found in the urinary system:",
+        "choices": ["Stratified squamous", "Stratified cuboidal", "Transitional", "Pseudostratified"],
+        "correctAnswer": 2,
+        "explanation": "Multiple layers with rounded, dome-shaped apical cells (some binucleated) that change shape with stretch = transitional epithelium. Lines the bladder, ureters, and proximal urethra — must accommodate volume changes as urine fills the system.",
+        "slideId": "transitional_bladder"
+      },
+      {
+        "afterParagraph": 22,
+        "type": "mcq",
+        "question": "Goblet cells are best described as:",
+        "choices": ["Multicellular endocrine glands", "Unicellular exocrine glands", "Sensory cells in the gut", "Stem cells of the intestinal lining"],
+        "correctAnswer": 1,
+        "explanation": "Goblet cells are unicellular exocrine glands — single cells embedded in columnar epithelium that secrete mucin (which becomes mucus). Found in the small/large intestine and respiratory tract.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 25,
+        "type": "mcq",
+        "question": "In APOCRINE secretion, what gets released?",
+        "choices": ["Just the secretion via exocytosis", "The apical portion of the cell pinches off and IS the secretion", "The entire cell ruptures and becomes the secretion", "Hormones into the bloodstream"],
+        "correctAnswer": 1,
+        "explanation": "Apocrine: the apical portion of the cell pinches off and becomes the secretion. Example: axillary sweat glands. Merocrine = exocytosis only. Holocrine = entire cell bursts (sebaceous oil glands).",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 26,
+        "type": "mcq",
+        "question": "Sebaceous (oil) glands of the skin secrete via which mode?",
+        "choices": ["Merocrine", "Apocrine", "Holocrine", "Endocrine"],
+        "correctAnswer": 2,
+        "explanation": "Sebaceous glands are HOLOCRINE — the entire cell ruptures, releasing sebum (oil) that lubricates skin and hair. New cells from below replace the destroyed ones.",
+        "slideId": null
+      }
+    ]
+  },
+  {
+    "sectionID": "ch04_s03",
+    "checkpoints": [
+      {
+        "afterParagraph": 2,
+        "type": "mcq",
+        "question": "All connective tissues develop from which embryonic source?",
+        "choices": ["Ectoderm", "Mesoderm", "Endoderm", "Neural crest"],
+        "correctAnswer": 1,
+        "explanation": "Connective tissues all derive from MESODERM — specifically from mesenchyme, the embryonic connective tissue. Mesenchymal stem cells persist in adult tissues and can differentiate into any CT cell type when needed for repair.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 2,
+        "type": "slide",
+        "question": "What embryonic connective tissue (Wharton's jelly) is shown?",
+        "choices": ["Mucous CT (mesenchyme-rich)", "Areolar CT", "Reticular tissue", "Dense regular CT"],
+        "correctAnswer": 0,
+        "explanation": "Pale, gel-like matrix with widely-scattered fibroblasts and few fibers = mucous connective tissue. Wharton's jelly is the canonical example — it cushions the umbilical cord vessels and disappears after birth.",
+        "slideId": "mucous_ct_umbilical"
+      },
+      {
+        "afterParagraph": 5,
+        "type": "mcq",
+        "question": "Which connective tissue cell BUILDS and MAINTAINS the matrix by secreting fibers and ground substance?",
+        "choices": ["Macrophage", "Mast cell", "Fibroblast", "Adipocyte"],
+        "correctAnswer": 2,
+        "explanation": "Fibroblasts secrete collagen, elastic, and reticular fibers + ground substance. They're the matrix architects. Once mature and quiescent, they're called fibrocytes. Macrophages eat debris; mast cells release inflammatory chemicals; adipocytes store fat.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 6,
+        "type": "mcq",
+        "question": "Which TYPE of adipocyte burns fat to generate body heat?",
+        "choices": ["White adipose", "Brown adipose", "Yellow adipose", "Reticular adipose"],
+        "correctAnswer": 1,
+        "explanation": "Brown adipose tissue contains many small lipid droplets (multilocular) and abundant mitochondria (which give it the brown color). It generates heat — abundant in newborns and in cold-exposed adults. White adipose stores energy with one large droplet per cell (unilocular).",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 6,
+        "type": "slide",
+        "question": "Which TYPE of adipose tissue is shown (note multiple small fat droplets per cell + central nuclei)?",
+        "choices": ["White adipose", "Brown adipose", "Reticular tissue", "Areolar tissue"],
+        "correctAnswer": 1,
+        "explanation": "Multilocular cells (many small lipid droplets) with central nuclei = brown adipose. The mitochondria are what make it brown. Specialized for non-shivering thermogenesis. White adipose is unilocular — one big droplet pushing the nucleus to the periphery.",
+        "slideId": "adipose_brown"
+      },
+      {
+        "afterParagraph": 9,
+        "type": "mcq",
+        "question": "Mast cells release histamine in response to injury. What does histamine do?",
+        "choices": ["Causes vasodilation and increases vessel permeability", "Constricts blood vessels", "Forms blood clots", "Engulfs pathogens"],
+        "correctAnswer": 0,
+        "explanation": "Histamine causes vasodilation (widening of blood vessels) and increases endothelial permeability — that's why allergic reactions cause swelling and redness. It allows immune cells and fluid to leak from vessels into infected/injured tissue.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 9,
+        "type": "slide",
+        "question": "This stained tissue contains mast cells. Which connective tissue role do they serve?",
+        "choices": ["Build the collagen matrix", "Release inflammatory chemicals like histamine", "Store fat", "Engulf pathogens"],
+        "correctAnswer": 1,
+        "explanation": "Mast cells are wandering immune-function cells in CT proper. They contain dark cytoplasmic granules packed with histamine and heparin. When triggered (e.g., by an allergen), they degranulate to release these chemicals, driving the inflammatory response.",
+        "slideId": "mast_cells_toluidine"
+      },
+      {
+        "afterParagraph": 11,
+        "type": "mcq",
+        "question": "Which protein fiber allows tissue to STRETCH and recoil?",
+        "choices": ["Collagen", "Reticular", "Elastic", "Keratin"],
+        "correctAnswer": 2,
+        "explanation": "Elastic fibers (made of elastin) stretch and snap back to original shape. Found in vocal cords, large arteries (which need to expand with each heartbeat and recoil), and skin. Collagen is strong but doesn't stretch much; reticular fibers form supportive networks.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 15,
+        "type": "slide",
+        "question": "Identify this connective tissue (energy storage and insulation):",
+        "choices": ["Areolar (loose)", "Adipose (white)", "Reticular", "Dense irregular"],
+        "correctAnswer": 1,
+        "explanation": "Large empty-looking cells (the lipid droplet was dissolved out during processing) with peripheral nuclei pushed to the cell edge = white adipose tissue. The 'signet-ring' shape is diagnostic.",
+        "slideId": "adipose_white"
+      },
+      {
+        "afterParagraph": 16,
+        "type": "slide",
+        "question": "Identify this universal packing tissue that underlies most epithelia:",
+        "choices": ["Areolar (loose CT)", "Dense irregular CT", "Reticular tissue", "Adipose"],
+        "correctAnswer": 0,
+        "explanation": "Loose meshwork of collagen + elastic fibers in abundant ground substance, with scattered fibroblasts — areolar CT. Acts as universal packing material, supports organs, and underlies essentially all epithelia of the body.",
+        "slideId": "areolar_mesentery"
+      },
+      {
+        "afterParagraph": 17,
+        "type": "slide",
+        "question": "What CT type is shown (supportive mesh of soft organs like spleen, liver, lymph nodes)?",
+        "choices": ["Areolar tissue", "Reticular tissue", "Adipose", "Dense regular CT"],
+        "correctAnswer": 1,
+        "explanation": "Fine, branching reticular fibers form a soft 'sponge' inside lymphatic organs (spleen, lymph nodes), the liver, and bone marrow. The reticular fibers are made of the same protein subunits as collagen but stay narrow and form supportive networks.",
+        "slideId": "reticular_spleen"
+      },
+      {
+        "afterParagraph": 19,
+        "type": "slide",
+        "question": "What dense connective tissue is shown (parallel collagen for unidirectional tension)?",
+        "choices": ["Dense regular CT (tendon)", "Dense irregular CT (dermis)", "Elastic CT", "Reticular tissue"],
+        "correctAnswer": 0,
+        "explanation": "Tightly packed PARALLEL collagen bundles with rows of fibroblast nuclei wedged between = dense regular CT. Built for unidirectional tension — perfect for tendons (muscle to bone) and ligaments (bone to bone).",
+        "slideId": "dense_regular_tendon"
+      },
+      {
+        "afterParagraph": 19,
+        "type": "slide",
+        "question": "Which dense CT is shown (interwoven collagen in many directions; found in dermis)?",
+        "choices": ["Dense regular CT", "Dense irregular CT", "Reticular tissue", "Elastic cartilage"],
+        "correctAnswer": 1,
+        "explanation": "Thick collagen bundles oriented in MANY directions (not parallel) = dense irregular CT. Resists tension from any direction. Found in the dermis of the skin, the fibrous capsules of organs and joints, and the submucosa of the digestive tract.",
+        "slideId": "dense_irregular_dermis"
+      },
+      {
+        "afterParagraph": 22,
+        "type": "slide",
+        "question": "Identify this cartilage (most common type, found at joint surfaces):",
+        "choices": ["Hyaline cartilage", "Fibrocartilage", "Elastic cartilage", "Bone"],
+        "correctAnswer": 0,
+        "explanation": "Smooth, glassy-looking matrix with chondrocytes in lacunae (often grouped in pairs or quads called isogenous groups) = hyaline cartilage. The 'glass-like' appearance (hyaline = glassy) is diagnostic. Most common cartilage; covers joint surfaces.",
+        "slideId": "hyaline_cartilage_trachea"
+      },
+      {
+        "afterParagraph": 22,
+        "type": "slide",
+        "question": "Which cartilage is shown (intervertebral disc; absorbs shock)?",
+        "choices": ["Hyaline cartilage", "Fibrocartilage", "Elastic cartilage", "Compact bone"],
+        "correctAnswer": 1,
+        "explanation": "Thick, parallel collagen bundles with rows of chondrocytes wedged between them = fibrocartilage. Tough, shock-absorbing. Found in intervertebral discs, the meniscus of the knee, and the pubic symphysis.",
+        "slideId": "fibrocartilage_disc"
+      },
+      {
+        "afterParagraph": 22,
+        "type": "slide",
+        "question": "Which cartilage is shown (external ear, epiglottis)?",
+        "choices": ["Hyaline cartilage", "Fibrocartilage", "Elastic cartilage", "Bone"],
+        "correctAnswer": 2,
+        "explanation": "Chondrocytes in lacunae embedded in a matrix densely woven with elastic fibers = elastic cartilage. Flexible AND holds shape (think how your earlobe bends and snaps back). Found in the external ear (pinna), epiglottis, and Eustachian tube.",
+        "slideId": "elastic_cartilage_ear"
+      },
+      {
+        "afterParagraph": 24,
+        "type": "slide",
+        "question": "What bone tissue is shown (concentric rings = osteons)?",
+        "choices": ["Spongy/cancellous bone", "Compact bone", "Hyaline cartilage", "Dense regular CT"],
+        "correctAnswer": 1,
+        "explanation": "Concentric circles of lamellae around central canals = osteons, the structural unit of compact bone. Lacunae (small dark spots) house osteocytes; canaliculi connect them. Compact bone forms the dense outer shell of bones.",
+        "slideId": "compact_bone_ground"
+      },
+      {
+        "afterParagraph": 24,
+        "type": "slide",
+        "question": "Identify this bone tissue (porous, with marrow-filled spaces between trabeculae):",
+        "choices": ["Compact bone", "Spongy (cancellous) bone", "Hyaline cartilage", "Reticular tissue"],
+        "correctAnswer": 1,
+        "explanation": "Lattice of bony struts (trabeculae) with empty marrow spaces between them = spongy (cancellous) bone. Lighter than compact bone but still strong; found at the ends of long bones and in vertebral bodies. The marrow spaces are the body's main blood-cell production sites.",
+        "slideId": "compact_spongy_bone"
+      },
+      {
+        "afterParagraph": 26,
+        "type": "mcq",
+        "question": "The fluid 'matrix' of blood is called:",
+        "choices": ["Serum", "Plasma", "Lymph", "Interstitial fluid"],
+        "correctAnswer": 1,
+        "explanation": "Plasma is the fluid ground substance of blood — about 55% of blood volume. The cellular elements (RBCs, WBCs, platelets) are suspended in it. Lymph is a separate fluid CT that returns interstitial fluid to the bloodstream and transports fats from the gut.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 26,
+        "type": "slide",
+        "question": "Identify this fluid connective tissue:",
+        "choices": ["Lymph", "Blood", "Adipose", "Reticular tissue"],
+        "correctAnswer": 1,
+        "explanation": "Field full of pink biconcave erythrocytes (RBCs) with occasional larger nucleated leukocytes (WBCs) and tiny platelets = peripheral blood smear. Cells suspended in plasma — a textbook example of fluid connective tissue.",
+        "slideId": "blood_smear"
+      }
+    ]
+  },
+  {
+    "sectionID": "ch04_s04",
+    "checkpoints": [
+      {
+        "afterParagraph": 0,
+        "type": "mcq",
+        "question": "Which is NOT one of the four key properties of muscle tissue?",
+        "choices": ["Excitability — responds to signals", "Contractility — shortens to produce force", "Elasticity — recoils to resting length", "Avascularity — lacks blood vessels"],
+        "correctAnswer": 3,
+        "explanation": "Muscle is the OPPOSITE of avascular — it's HIGHLY vascularized because contracting cells need a huge supply of oxygen and nutrients. The four key properties are excitability, contractility, extensibility (can be stretched), and elasticity (returns to resting length).",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 1,
+        "type": "slide",
+        "question": "Identify this muscle type (long, multinucleated, peripheral nuclei, striated):",
+        "choices": ["Skeletal muscle", "Cardiac muscle", "Smooth muscle"],
+        "correctAnswer": 0,
+        "explanation": "Long cylindrical fibers with MULTIPLE nuclei pushed to the periphery + visible striations from actin/myosin alignment = skeletal muscle. Voluntary, attached to bones via tendons.",
+        "slideId": "skeletal_long"
+      },
+      {
+        "afterParagraph": 2,
+        "type": "slide",
+        "question": "Identify this muscle type (note the dark bands between cells = intercalated discs):",
+        "choices": ["Skeletal muscle", "Cardiac muscle", "Smooth muscle"],
+        "correctAnswer": 1,
+        "explanation": "Branching, striated fibers with single CENTRAL nuclei + dark bands between cells = cardiac muscle. The dark bands are intercalated discs — gap+anchoring junctions that electrically and mechanically couple cells so the heart contracts as a unit. Autorhythmic and involuntary.",
+        "slideId": "cardiac_intercalated"
+      },
+      {
+        "afterParagraph": 3,
+        "type": "slide",
+        "question": "Which muscle type is shown (spindle-shaped cells, no striations, single central nucleus)?",
+        "choices": ["Skeletal muscle", "Cardiac muscle", "Smooth muscle"],
+        "correctAnswer": 2,
+        "explanation": "Spindle-shaped (tapered) cells with a single central nucleus and NO visible striations = smooth muscle. Involuntary; found in walls of hollow organs (gut, bladder, blood vessels, uterus, airways).",
+        "slideId": "smooth_muscle"
+      }
+    ]
+  },
+  {
+    "sectionID": "ch04_s05",
+    "checkpoints": [
+      {
+        "afterParagraph": 0,
+        "type": "mcq",
+        "question": "What does it mean for nervous tissue to be 'excitable'?",
+        "choices": ["It is highly vascularized", "It can respond to stimuli with electrochemical signals", "It contracts to produce force", "It contains many fibroblasts"],
+        "correctAnswer": 1,
+        "explanation": "Excitable = capable of generating and propagating electrochemical signals (action potentials). Both nervous and muscle tissue are excitable. Nervous tissue uses this for communication; muscle uses it to trigger contraction.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 1,
+        "type": "slide",
+        "question": "These cells transmit electrochemical signals throughout the nervous system. They are:",
+        "choices": ["Neuroglia (glial cells)", "Neurons", "Schwann cells", "Astrocytes"],
+        "correctAnswer": 1,
+        "explanation": "Neurons are the signaling cells of the nervous system. Three main parts: cell body (soma) with the nucleus, dendrites that receive signals, and one axon that transmits the signal to the next cell. Neuroglia SUPPORT neurons but don't conduct impulses themselves.",
+        "slideId": "neuron_golgi"
+      },
+      {
+        "afterParagraph": 1,
+        "type": "slide",
+        "question": "Identify this nervous tissue structure (cluster of large round neuron cell bodies in the PNS):",
+        "choices": ["Spinal cord cross-section", "Dorsal root ganglion", "Peripheral nerve in long-section", "Brain cortex"],
+        "correctAnswer": 1,
+        "explanation": "Cluster of large round neuronal cell bodies (sensory neurons), each surrounded by satellite cells, packed in a discrete bundle = dorsal root ganglion. DRGs sit just outside the spinal cord and house the cell bodies of incoming sensory neurons.",
+        "slideId": "dorsal_root_ganglion"
+      },
+      {
+        "afterParagraph": 2,
+        "type": "mcq",
+        "question": "Which glial cell produces myelin in the PERIPHERAL nervous system?",
+        "choices": ["Oligodendrocyte", "Schwann cell", "Astrocyte", "Microglia"],
+        "correctAnswer": 1,
+        "explanation": "Schwann cells myelinate axons in the PNS (peripheral nervous system). Oligodendrocytes do the same job in the CNS. One Schwann cell wraps a single PNS axon; one oligodendrocyte can wrap multiple CNS axons.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 2,
+        "type": "slide",
+        "question": "What nervous-tissue structure is shown (bundles of axons myelinated by Schwann cells)?",
+        "choices": ["Spinal cord", "Peripheral nerve", "Dorsal root ganglion", "Brain cortex"],
+        "correctAnswer": 1,
+        "explanation": "Parallel bundles of axons running together, each axon insulated by a Schwann-cell myelin sheath = peripheral nerve. The dark dots between axons are Schwann-cell nuclei. This image shows both longitudinal and cross-section views.",
+        "slideId": "peripheral_nerve"
+      }
+    ]
+  },
+  {
+    "sectionID": "ch04_s06",
+    "checkpoints": [
+      {
+        "afterParagraph": 2,
+        "type": "mcq",
+        "question": "Which of these is NOT one of the four cardinal signs of inflammation?",
+        "choices": ["Redness", "Swelling", "Pus formation", "Local heat"],
+        "correctAnswer": 2,
+        "explanation": "The four cardinal signs (first described in antiquity) are: redness, swelling, pain, and local heat. Pus is a possible sign of infection but not part of the classic inflammation tetrad. A fifth — loss of function — is sometimes added.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 3,
+        "type": "mcq",
+        "question": "Which chemical signal causes the vasodilation that produces redness and warmth at an injury?",
+        "choices": ["Histamine", "Insulin", "Hyaluronan", "Keratin"],
+        "correctAnswer": 0,
+        "explanation": "Histamine, released by mast cells in response to tissue damage, causes vasodilation (widening of blood vessels) and increased capillary permeability — redness, warmth, and swelling are the visible result.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 4,
+        "type": "mcq",
+        "question": "What is the process called when the borders of a wound are physically drawn together during healing?",
+        "choices": ["Coagulation", "Wound contraction", "Apoptosis", "Vasodilation"],
+        "correctAnswer": 1,
+        "explanation": "Wound contraction physically pulls the edges of a wound closer together (myofibroblasts do the pulling). It facilitates SECONDARY UNION when the wound is too wide to be sutured for primary union. Coagulation is the clotting that initially stops bleeding.",
+        "slideId": null
+      },
+      {
+        "afterParagraph": 7,
+        "type": "mcq",
+        "question": "What are telomeres and why do they matter for aging?",
+        "choices": ["Energy storage molecules in cells", "Repetitive DNA at chromosome ends that shorten with each division", "A type of inflammatory cell", "Stem cells in adult tissues"],
+        "correctAnswer": 1,
+        "explanation": "Telomeres are repetitive DNA caps at the ends of chromosomes. They shorten with each cell division and act as a 'replication clock' — when too short, the cell can no longer divide (or undergoes apoptosis). This contributes to tissue aging and limits regenerative capacity.",
+        "slideId": null
+      }
+    ]
+  }
+]

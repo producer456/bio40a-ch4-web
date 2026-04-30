@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIO 40A — Chapter 4: Tissues</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import { el, loadJSON } from "./js/app.js";
+
+    const root = document.getElementById("root");
+
+    // Header
+    root.appendChild(el("div", { class: "app-header" }, [
+      el("h1", {}, "BIO 40A — Chapter 4")
+    ]));
+
+    const container = el("div", { class: "container" });
+    root.appendChild(container);
+
+    // Hero
+    container.appendChild(el("div", { class: "hero" }, [
+      el("div", { class: "badge" }, "CHAPTER 4 HUB"),
+      el("h2", {}, "Tissues"),
+      el("p", {}, "Read with retention checks, ID tissues from real slides, then test yourself.")
+    ]));
+
+    // Read by Section
+    const ch = await loadJSON("data/ch04.json");
+    const checkpoints = await loadJSON("data/ch04_checkpoints.json");
+
+    const cpBySection = Object.fromEntries(
+      checkpoints.map(g => [g.sectionID, g.checkpoints])
+    );
+
+    const readGroup = el("div", { class: "section-group" });
+    readGroup.appendChild(el("h3", { class: "section-header" }, "Read by Section"));
+    for (const section of ch.sections) {
+      if (section.id === "ch04_s00") continue; // skip empty intro
+      const cps = cpBySection[section.id] || [];
+      const slides = cps.filter(c => c.type === "slide").length;
+      const subParts = [`${section.content.length} paragraphs`];
+      if (cps.length) subParts.push(`${cps.length} checkpoints (${slides} slide-ID)`);
+
+      readGroup.appendChild(el("a", {
+        class: "card-link",
+        href: `reader.html?section=${encodeURIComponent(section.id)}`
+      }, [
+        el("div", { class: "card-row" }, [
+          el("div", { class: "card-icon" }, "📖"),
+          el("div", { class: "card-body" }, [
+            el("div", { class: "card-title" }, section.title.trim()),
+            el("div", { class: "card-sub" }, subParts.join(" · "))
+          ]),
+          el("div", { class: "card-chev" }, "›")
+        ])
+      ]));
+    }
+    container.appendChild(readGroup);
+
+    // Histology Atlas
+    const histGroup = el("div", { class: "section-group" });
+    histGroup.appendChild(el("h3", { class: "section-header" }, "Histology Atlas"));
+
+    const games = [
+      ["🔬", "Tissue ID Quiz", "10-question round — identify tissues from real slides", "tissue-id.html"],
+      ["⏱️", "Speed Match", "Pair 4 slides with their tissue names against the clock", "match.html"],
+      ["🗂️", "Slide Gallery", "Browse all reference slides with key features", "gallery.html"],
+    ];
+    for (const [icon, title, sub, href] of games) {
+      histGroup.appendChild(el("a", { class: "card-link", href }, [
+        el("div", { class: "card-row" }, [
+          el("div", { class: "card-icon" }, icon),
+          el("div", { class: "card-body" }, [
+            el("div", { class: "card-title" }, title),
+            el("div", { class: "card-sub" }, sub)
+          ]),
+          el("div", { class: "card-chev" }, "›")
+        ])
+      ]));
+    }
+    container.appendChild(histGroup);
+
+    // Attribution
+    container.appendChild(el("div", { class: "attribution" },
+      "Text content adapted from OpenStax Anatomy & Physiology 2e (CC BY 4.0). " +
+      "Histology micrographs from OpenStax (CC BY 4.0) and Wikimedia Commons (public domain or CC). " +
+      "Personal study tool — not affiliated with OpenStax."
+    ));
+  </script>
+</body>
+</html>

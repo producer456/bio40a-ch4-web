@@ -1,0 +1,404 @@
+[
+  {
+    "id": "simple_squamous_pavement",
+    "image": "simple_squamous_pavement.png",
+    "tissueType": "Simple Squamous",
+    "label": "Simple Squamous (Pavement) \u2014 Mesentery",
+    "keyFeatures": [
+      "flat cells",
+      "single layer",
+      "scattered nuclei"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Squamous_Epithelium_(40823230315).jpg",
+    "attribution": "berkshirecommunitycollege via Wikimedia Commons (CC0)",
+    "hasImage": true,
+    "license": "CC0"
+  },
+  {
+    "id": "simple_cuboidal_pancreas",
+    "image": "simple_cuboidal_pancreas.png",
+    "tissueType": "Simple Cuboidal",
+    "label": "Simple Cuboidal \u2014 Pancreatic Duct",
+    "keyFeatures": [
+      "box-shaped cells",
+      "central nuclei",
+      "single layer"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Cuboidal_Epithelium_(39914417240).jpg",
+    "attribution": "berkshirecommunitycollege via Wikimedia Commons (CC0)",
+    "hasImage": true,
+    "license": "CC0"
+  },
+  {
+    "id": "simple_columnar_jejunum",
+    "image": "simple_columnar_jejunum.png",
+    "tissueType": "Simple Columnar",
+    "label": "Simple Columnar \u2014 Jejunum",
+    "keyFeatures": [
+      "tall cells",
+      "basal nuclei",
+      "goblet cells",
+      "microvilli brush border"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(27854452128).jpg",
+    "attribution": "berkshirecommunitycollege via Wikimedia Commons (CC0)",
+    "hasImage": true,
+    "license": "CC0"
+  },
+  {
+    "id": "pseudostratified_trachea",
+    "image": "pseudostratified_trachea.png",
+    "tissueType": "Pseudostratified Columnar",
+    "label": "Pseudostratified Columnar \u2014 Trachea",
+    "keyFeatures": [
+      "cilia",
+      "goblet cells",
+      "varying nuclei depth",
+      "single layer"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Trachea_(mammal)_histology_cross-section.png",
+    "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+    "hasImage": true,
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "strat_squamous_keratinized",
+    "image": "strat_squamous_keratinized.png",
+    "tissueType": "Stratified Squamous (Keratinized)",
+    "label": "Keratinized Stratified Squamous \u2014 Thick Skin",
+    "keyFeatures": [
+      "multiple layers",
+      "keratin layer",
+      "flat apical cells"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:502_Layers_of_epidermis.jpg",
+    "attribution": "OpenStax A&P / Wikimedia Commons (CC BY 3.0)",
+    "hasImage": true,
+    "license": "CC BY 3.0"
+  },
+  {
+    "id": "strat_squamous_nonkeratinized",
+    "image": "strat_squamous_nonkeratinized.png",
+    "tissueType": "Stratified Squamous (Non-keratinized)",
+    "label": "Non-keratinized Stratified Squamous \u2014 Esophagus",
+    "keyFeatures": [
+      "multiple layers",
+      "no keratin"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Histopathology_of_Barrett's_esophagus,_original.jpg",
+    "attribution": "Mikael H\u00e4ggstr\u00f6m via Wikimedia Commons (CC0)",
+    "hasImage": true,
+    "license": "CC0"
+  },
+  {
+    "id": "strat_cuboidal_esophagus",
+    "image": "strat_cuboidal_esophagus.png",
+    "tissueType": "Stratified Cuboidal",
+    "label": "Stratified Cuboidal \u2014 Esophagus Gland Duct",
+    "keyFeatures": [
+      "two layers of cube cells"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:WVSOM_Parotid_Gland1.JPG",
+    "attribution": "WVSOM via Wikimedia Commons (CC BY 3.0)",
+    "hasImage": true,
+    "license": "CC BY 3.0"
+  },
+  {
+    "id": "transitional_bladder",
+    "image": "transitional_bladder.png",
+    "tissueType": "Transitional",
+    "label": "Transitional \u2014 Bladder",
+    "keyFeatures": [
+      "dome-shaped apical cells",
+      "multiple layers"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Epith_transitional.jpg",
+    "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+    "hasImage": true,
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "areolar_mesentery",
+    "image": "areolar_mesentery.png",
+    "tissueType": "Areolar (Loose CT)",
+    "label": "Areolar Loose CT \u2014 Mesentery",
+    "keyFeatures": [
+      "scattered fibroblasts",
+      "loose collagen fibers",
+      "ground substance"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Loose_Aerolar_(39977986900).jpg",
+    "attribution": "berkshirecommunitycollege via Wikimedia Commons (CC0)",
+    "hasImage": true,
+    "license": "CC0"
+  },
+  {
+    "id": "adipose_white",
+    "image": "adipose_white.png",
+    "tissueType": "Adipose (White)",
+    "label": "White Adipose \u2014 Mesentery",
+    "keyFeatures": [
+      "large empty-looking cells",
+      "peripheral nuclei",
+      "signet-ring shape"
+    ],
+    "sourceURL": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "attribution": "OpenStax A&P 2e Fig. 4.3.4 (CC BY 4.0)",
+    "hasImage": true
+  },
+  {
+    "id": "adipose_brown",
+    "image": "adipose_brown.png",
+    "tissueType": "Adipose (Brown)",
+    "label": "Brown Adipose Tissue",
+    "keyFeatures": [
+      "multilocular fat cells",
+      "central nuclei",
+      "many small vacuoles"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Tecido_adiposo_multilocular_brown_adipose_tissue.gif",
+    "attribution": "Wikimedia Commons (Public Domain)",
+    "hasImage": true,
+    "license": "Public domain"
+  },
+  {
+    "id": "reticular_spleen",
+    "image": "reticular_spleen.png",
+    "tissueType": "Reticular CT",
+    "label": "Reticular CT \u2014 Spleen",
+    "keyFeatures": [
+      "thin branching fibers",
+      "supportive mesh"
+    ],
+    "sourceURL": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "attribution": "OpenStax A&P 2e Fig. 4.3.5 (CC BY 4.0)",
+    "hasImage": true
+  },
+  {
+    "id": "dense_regular_tendon",
+    "image": "dense_regular_tendon.png",
+    "tissueType": "Dense Regular CT",
+    "label": "Dense Regular CT \u2014 Tendon",
+    "keyFeatures": [
+      "parallel collagen bundles",
+      "rows of fibrocyte nuclei"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Dense_regular1.jpg",
+    "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+    "hasImage": true,
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "dense_irregular_dermis",
+    "image": "dense_irregular_dermis.png",
+    "tissueType": "Dense Irregular CT",
+    "label": "Dense Irregular CT \u2014 Dermis",
+    "keyFeatures": [
+      "interwoven collagen bundles",
+      "scattered fibroblasts"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Hust%C3%A9_kolag%C3%A9nov%C3%A9_v%C3%A4zivo_neusporiadan%C3%A9,_Dense_irregular_connective_tissue.jpg",
+    "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+    "hasImage": true,
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "mucous_ct_umbilical",
+    "image": "mucous_ct_umbilical.png",
+    "tissueType": "Mucous CT (Wharton's Jelly)",
+    "label": "Mucous CT \u2014 Umbilical Cord (Wharton's Jelly)",
+    "keyFeatures": [
+      "gel-like matrix",
+      "scattered fibroblasts"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Histological_cross-sections_of_the_human_umbilical_cord.png",
+    "attribution": "Wikimedia Commons (CC BY 4.0)",
+    "hasImage": true,
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "mast_cells_toluidine",
+    "image": "mast_cells_toluidine.png",
+    "tissueType": "Mast Cells",
+    "label": "Mast Cells \u2014 Pancreas",
+    "keyFeatures": [
+      "purple metachromatic granules"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Mast_Cell,_Bone_Marrow_Aspirate,_Wright_Stain_(5916735712).jpg",
+    "attribution": "Ed Uthman via Wikimedia Commons (CC BY 2.0)",
+    "hasImage": true,
+    "license": "CC BY 2.0"
+  },
+  {
+    "id": "hyaline_cartilage_trachea",
+    "image": "hyaline_cartilage_trachea.png",
+    "tissueType": "Hyaline Cartilage",
+    "label": "Hyaline Cartilage \u2014 Trachea",
+    "keyFeatures": [
+      "chondrocytes in lacunae",
+      "smooth glassy matrix",
+      "isogenous groups"
+    ],
+    "sourceURL": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "attribution": "OpenStax A&P 2e Fig. 4.3.7 (CC BY 4.0)",
+    "hasImage": true
+  },
+  {
+    "id": "elastic_cartilage_ear",
+    "image": "elastic_cartilage_ear.png",
+    "tissueType": "Elastic Cartilage",
+    "label": "Elastic Cartilage \u2014 External Ear",
+    "keyFeatures": [
+      "dark elastic fibers",
+      "chondrocytes in lacunae"
+    ],
+    "sourceURL": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "attribution": "OpenStax A&P 2e Fig. 4.3.7 (CC BY 4.0)",
+    "hasImage": true
+  },
+  {
+    "id": "fibrocartilage_disc",
+    "image": "fibrocartilage_disc.png",
+    "tissueType": "Fibrocartilage",
+    "label": "Fibrocartilage \u2014 Intervertebral Disc",
+    "keyFeatures": [
+      "thick parallel collagen bundles",
+      "rows of chondrocytes"
+    ],
+    "sourceURL": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "attribution": "OpenStax A&P 2e Fig. 4.3.7 (CC BY 4.0)",
+    "hasImage": true
+  },
+  {
+    "id": "compact_bone_ground",
+    "image": "compact_bone_ground.png",
+    "tissueType": "Compact Bone",
+    "label": "Compact Bone \u2014 Ground Section",
+    "keyFeatures": [
+      "osteons",
+      "central canal",
+      "concentric lamellae",
+      "lacunae"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Compact_bone_histology_2014.jpg",
+    "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+    "hasImage": true,
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "compact_spongy_bone",
+    "image": "compact_spongy_bone.png",
+    "tissueType": "Compact and Spongy Bone",
+    "label": "Compact + Spongy Bone",
+    "keyFeatures": [
+      "osteons",
+      "trabeculae",
+      "marrow spaces"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Spongy_bone_in_polarized_light.jpg",
+    "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+    "hasImage": true,
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "skeletal_long",
+    "image": "skeletal_long.png",
+    "tissueType": "Skeletal Muscle",
+    "label": "Skeletal Muscle \u2014 Longitudinal",
+    "keyFeatures": [
+      "striations",
+      "peripheral nuclei",
+      "long cylindrical fibers"
+    ],
+    "sourceURL": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "attribution": "OpenStax A&P 2e Fig. 4.4.1 (CC BY 4.0)",
+    "hasImage": true
+  },
+  {
+    "id": "cardiac_intercalated",
+    "image": "cardiac_intercalated.png",
+    "tissueType": "Cardiac Muscle",
+    "label": "Cardiac Muscle \u2014 Intercalated Discs",
+    "keyFeatures": [
+      "intercalated discs",
+      "branching fibers",
+      "central nuclei",
+      "striations"
+    ],
+    "sourceURL": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "attribution": "OpenStax A&P 2e Fig. 4.4.1 (CC BY 4.0)",
+    "hasImage": true
+  },
+  {
+    "id": "smooth_muscle",
+    "image": "smooth_muscle.png",
+    "tissueType": "Smooth Muscle",
+    "label": "Smooth Muscle",
+    "keyFeatures": [
+      "spindle-shaped cells",
+      "central nuclei",
+      "no striations"
+    ],
+    "sourceURL": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "attribution": "OpenStax A&P 2e Fig. 4.4.1 (CC BY 4.0)",
+    "hasImage": true
+  },
+  {
+    "id": "neuron_golgi",
+    "image": "neuron_golgi.png",
+    "tissueType": "Neuron (Multipolar)",
+    "label": "Multipolar Neurons \u2014 Golgi Stain (Brain)",
+    "keyFeatures": [
+      "cell body",
+      "dendrites",
+      "axon"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:The_microstructural_organization_of_the_cerebellar_cortex.jpg",
+    "attribution": "Wikimedia Commons (CC BY 4.0)",
+    "hasImage": true,
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "peripheral_nerve",
+    "image": "peripheral_nerve.png",
+    "tissueType": "Peripheral Nerve",
+    "label": "Peripheral Nerve \u2014 Long & Cross",
+    "keyFeatures": [
+      "axons",
+      "myelin sheaths",
+      "Schwann cell nuclei"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:1319_Nerve_StructureN_EU.jpg",
+    "attribution": "OpenStax A&P 2e Fig 13.19 / Wikimedia Commons (CC BY 4.0)",
+    "hasImage": true,
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "dorsal_root_ganglion",
+    "image": "dorsal_root_ganglion.png",
+    "tissueType": "Dorsal Root Ganglion",
+    "label": "Dorsal Root Ganglion",
+    "keyFeatures": [
+      "large round cell bodies",
+      "satellite cells"
+    ],
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:1318b_Dorsal_Root_Ganglion.jpg",
+    "attribution": "OpenStax A&P 2e Fig 13.18b / Wikimedia Commons (CC BY 4.0)",
+    "hasImage": true,
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "blood_smear",
+    "image": "blood_smear.png",
+    "tissueType": "Blood (Fluid CT)",
+    "label": "Peripheral Blood Smear",
+    "keyFeatures": [
+      "RBCs",
+      "leukocytes",
+      "platelets"
+    ],
+    "sourceURL": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "attribution": "OpenStax A&P 2e Fig. 4.3.10 (CC BY 4.0)",
+    "hasImage": true
+  }
+]
